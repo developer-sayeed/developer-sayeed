@@ -1,1 +1,1 @@
-{"versionCode": 30, "versionName": "1.1.9", "apkUrl": "https://raw.githubusercontent.com/developer-sayeed/developer-sayeed/main/hk-inventory-app/hk-inventory-native.apk.b64", "notes": "Footer tab Operations renamed to Inspection; Recent Activities moved to bottom of Dashboard"}
+{"versionCode": 31, "versionName": "1.2.0", "apkUrl": "https://raw.githubusercontent.com/developer-sayeed/developer-sayeed/main/hk-inventory-app/hk-inventory-native.apk.b64", "notes": "Force update: new versions now install before the app opens."}
