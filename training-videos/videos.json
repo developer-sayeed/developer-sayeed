@@ -1,0 +1,118 @@
+{
+ "version": 1,
+ "baseUrl": "https://raw.githubusercontent.com/developer-sayeed/developer-sayeed/main/training-videos/",
+ "videos": [
+  {
+   "date": "2026-12-01",
+   "topic": "Guest Room Cleaning Procedure",
+   "file": "2026-12-01.mp4.b64",
+   "size": 1367905,
+   "sha256": "df290c6f630fccf7bc01c8a5efc9b31160c07a49e9c2d73931853035ed8a5016"
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "Bathroom Cleaning & Sanitization",
+   "file": "2026-12-02.mp4.b64",
+   "size": 1460591,
+   "sha256": "0a5bcc52cf1a6e1f532b44900a0e8bceaa16c14201248c9e57e967fa2b49d4ba"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "Standard Bed Making Procedure",
+   "file": "2026-12-03.mp4.b64",
+   "size": 1347229,
+   "sha256": "14ee7480b521bff876e0f6eec3e9823f223476bedcadbb77b41bd75bb1d72b99"
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "Dusting & High-Touch Point Cleaning",
+   "file": "2026-12-04.mp4.b64",
+   "size": 1346511,
+   "sha256": "c234e5512f4a5954ff7c491cbe49e44f4e706bfe0f95787cf2960f4bb66f0f23"
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "Housekeeping Trolley Setup",
+   "file": "2026-12-05.mp4.b64",
+   "size": 1323734,
+   "sha256": "2c856aa44487e02d1df45b8573d8f04c6168aa471754500b14fe671c8604bbce"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "Linen Handling & Control",
+   "file": "2026-12-06.mp4.b64",
+   "size": 1290862,
+   "sha256": "1483482616425160c63ec916f92c54149f3b9db8cd384be40d8c486b1c6a917a"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "Public Area Cleaning Standards",
+   "file": "2026-12-07.mp4.b64",
+   "size": 1423797,
+   "sha256": "4c68e0e3b11dbb60d2e80c26f744e8cf7f56780f50ffa7205e7097f93afb5dc6"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "Floor Cleaning & Maintenance",
+   "file": "2026-12-08.mp4.b64",
+   "size": 1402050,
+   "sha256": "5e40300d4742590bad79d38c6b9395b387d321fd718a845c6eee7ddc23ee56c3"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "Glass & Mirror Cleaning",
+   "file": "2026-12-09.mp4.b64",
+   "size": 1269578,
+   "sha256": "db20df89ded375206a393598df927c8cb5a67cb9bbb7c509d5652707b0d047ab"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "Guest Room Amenities Replenishment",
+   "file": "2026-12-10.mp4.b64",
+   "size": 1538959,
+   "sha256": "cf9f81d2702d792c050a320392f64d1283d26d13512c4d3c1d77d91eb9b3d9fe"
+  },
+  {
+   "date": "2026-12-11",
+   "topic": "Turndown Service Procedure",
+   "file": "2026-12-11.mp4.b64",
+   "size": 1327467,
+   "sha256": "c68d1fe9a42e7e1737f00d0683ab9ca5b98b144d343477531834a734a4683a05"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "Deep Cleaning Procedure",
+   "file": "2026-12-12.mp4.b64",
+   "size": 1416038,
+   "sha256": "eb180c4d6ddbfde1af6ee87cbe0061487f8d2650f0ed7bb16d4613e4d826155f"
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "Carpet Stain Treatment & Spot Cleaning",
+   "file": "2026-12-13.mp4.b64",
+   "size": 1436749,
+   "sha256": "f20a58b1f051eef02435de7a4f41d7e87d5592161d25642f4c666ad3905eb70a"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "In-Room Coffee & Beverage Station Standards",
+   "file": "2026-12-14.mp4.b64",
+   "size": 1534874,
+   "sha256": "ea7771753b1fdfe722dc4aa8773a3863caba79c94e95af9e2c464895d7f45fb3"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "DND & Make-Up Room Management",
+   "file": "2026-12-15.mp4.b64",
+   "size": 1368784,
+   "sha256": "965a9244a20a9ad4cda239d5366f113d4594824b00599d4ad5d94d19da416697"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "Final Room Presentation & Guest Satisfaction",
+   "file": "2026-12-16.mp4.b64",
+   "size": 2226377,
+   "sha256": "5d3fe4fd9f86f37d31a24c9a51e89eb75dd98f2eb059d12591d3f98bf66a05a8"
+  }
+ ]
+}
